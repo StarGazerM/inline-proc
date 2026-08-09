@@ -1,0 +1,23 @@
+[package]
+name = "inline-proc"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+description = "Define function-like procedural macros as ordinary annotated Rust functions"
+repository = "https://github.com/StarGazerM/inline-proc"
+readme = "README.md"
+keywords = ["macro", "procedural", "hygiene", "cargo", "codegen"]
+categories = ["development-tools::procedural-macro-helpers"]
+
+[workspace]
+members = [
+    "driver",
+    "tag",
+    "tests/ascent",
+    "tests/acceptance",
+]
+resolver = "3"
+
+[dependencies]
+inline-proc-tag = { version = "0.1.0", path = "tag" }

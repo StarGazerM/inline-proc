@@ -1,0 +1,17 @@
+[package]
+name = "inline-proc-tag"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+description = "Internal source tags for inline-proc"
+repository = "https://github.com/StarGazerM/inline-proc"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+blake3 = "1.8"
+proc-macro2 = "1.0"
+quote = "1.0"
+syn = { version = "2.0", features = ["full"] }

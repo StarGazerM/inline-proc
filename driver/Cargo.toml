@@ -1,0 +1,24 @@
+[package]
+name = "cargo-inline-proc"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+description = "Cargo pre-driver for span-preserving package-local procedural macros"
+repository = "https://github.com/StarGazerM/inline-proc"
+readme = "../README.md"
+keywords = ["cargo", "macro", "procedural", "hygiene", "codegen"]
+categories = ["development-tools::cargo-plugins"]
+
+[[bin]]
+name = "cargo-inline-proc"
+path = "src/main.rs"
+
+[dependencies]
+blake3 = "1.8"
+proc-macro2 = { version = "1.0", features = ["span-locations"] }
+quote = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+syn = { version = "2.0", features = ["full", "parsing"] }
+toml = "0.9"

@@ -1,0 +1,16 @@
+Attribution
+===========
+
+Early experiments were informed by Token Goblin 0.3.0 at commit
+8dbfaaf2b4e1cb5fc7b12633dd4c43e22cd52703:
+https://github.com/vldm/token-goblin
+
+Token Goblin is licensed under MIT OR Apache-2.0. The current implementation
+does not use its proxy protocol, token serialization, or span reconstruction.
+
+The single-package battle fixture under tests/ascent is derived from Ascent
+0.8.0 by Arash Sahebolamri:
+https://github.com/s-arash/ascent
+
+Ascent is licensed under MIT. The fixture collapses Ascent's runtime, base, and
+macro-compiler packages solely to test the inline-proc architecture.

@@ -1,0 +1,24 @@
+[package]
+name = "inline-proc-acceptance"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+inline-proc = { path = "../.." }
+
+[dev-dependencies]
+proc-macro2 = "1.0"
+quote = "1.0"
+syn = { version = "2.0", features = ["full"] }
+
+[features]
+compile-fail = []
+
+[[example]]
+name = "dynamic_definition"
+required-features = ["compile-fail"]
+
+[[example]]
+name = "diagnostic_span"
+required-features = ["compile-fail"]
